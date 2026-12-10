@@ -1,7 +1,12 @@
-## uhm hi?
+𝐋𝖾𝗍𝗌 ᥣα𝗒 ᑯⱺω𐓣 𝗍ɦ𝖾 ᑲ𝖾α𝗍!!~
 
-boi whaddya doing here :^
+ 𝐙𝗂ᥣⱺ
+ 
+𝗂ꭑ 𝗃υ𝗌𝗍 α 𐓣ⱺ𝗋ꭑαᥣ 𝗀𝗂𝗋ᥣ ω𝗂𝗍ɦ α 𐓣ⱺ𝗋ꭑαᥣ ᥣ𝗂𝖿𝖾
 
-<img width="736" height="736" alt="boombox" src="https://github.com/user-attachments/assets/d066a7e0-e840-4c4b-a2c8-6fe00646f2d2" />
+𝐁ⱺⱺꭑᑲⱺ𝗑 #1 𝖿α𐓣/𝗀ᥣαƶ𝖾𝗋
 
-uhh um uhh yeah editing this later when i have motivation
+
+
+
+
