@@ -1,12 +1,3 @@
-𝐋𝖾𝗍𝗌 ᥣα𝗒 ᑯⱺω𐓣 𝗍ɦ𝖾 ᑲ𝖾α𝗍!!~
+<img width="736" height="450" alt="boombox art 📻__ phighting art" src="https://github.com/user-attachments/assets/547781f3-6779-460e-936e-6b11711303a6" />
 
- 𝐙𝗂ᥣⱺ
- 
-𝗂ꭑ 𝗃υ𝗌𝗍 α 𐓣ⱺ𝗋ꭑαᥣ 𝗀𝗂𝗋ᥣ ω𝗂𝗍ɦ α 𐓣ⱺ𝗋ꭑαᥣ ᥣ𝗂𝖿𝖾
-
-𝐁ⱺⱺꭑᑲⱺ𝗑 #1 𝖿α𐓣/𝗀ᥣαƶ𝖾𝗋
-
-
-
-
-
+   this section is a wip ok
