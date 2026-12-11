@@ -5,7 +5,7 @@
 
 
 
-[![Typing SVG](https://readme-typing-svg.herokuapp.com?font=Fira+Code&size=32&pause=1000&color=50AB1D&width=435&lines=%F0%91%A3%B2+%CE%B9%D1%82%D1%95+%D1%8F%D1%94%CE%B1%E2%84%93%E2%84%93%D1%83+%C2%A2%CF%83%E2%84%93%E2%88%82...;%F0%91%A3%B2+%C2%A2%CE%B1%CE%B7+%CF%89%D1%94+g%CF%83+%D0%BD%CF%83%D0%BC%D1%94+%CE%B7%CF%83%CF%89%3F;%F0%91%A3%B2+%D1%83%D1%94%CF%81%2C+%D0%B2%CE%B1%E2%88%82+%CE%B9%E2%88%82%D1%94%CE%B1+%D1%82%CF%83+g%CF%83+%CF%83%CF%85%D1%82.;%F0%91%A3%B2+%CF%89%D1%94'%D1%8F%D1%94+g%CF%83%CE%B9%CE%B7'+%D0%BD%CF%83%D0%BC%D1%94;%F0%91%A3%B2+%C2%A2%CE%B1%CE%B7+%CE%B9+%D0%BC%CE%B1%D0%BA%D1%94+%D0%BD%CF%83%D1%82+%C2%A2%D0%BD%CF%83%C2%A2%CF%83+%C6%92%CF%83%D1%8F+%D1%83%CF%83%CF%85%3F;%F0%91%A3%B2+%D1%95%CF%85%D1%8F%D1%94!)](https://git.io/typing-svg)
+[![Typing SVG](https://readme-typing-svg.herokuapp.com?font=Fira+Code&size=32&duration=3000&pause=1000&color=50AB1D&width=435&lines=%F0%91%A3%B2+%CE%B9%D1%82%D1%95+%CE%B7%CE%B9%C2%A2%D1%94+%D0%BD%D1%94%D1%8F%D1%94.;%F0%91%A3%B2+%E2%88%82%CF%83%CE%B7%D1%82+%D1%83%CF%83%CF%85+%D1%82%D0%BD%CE%B9%CE%B7%D0%BA%3F;%F0%91%A3%B2+%CE%B9%D1%82%D1%95+%CE%B7%CE%B9%C2%A2%D1%94+%D0%BD%D1%94%D1%8F%D1%94.;%F0%91%A3%B2+%E2%88%82%CF%83%CE%B7%D1%82+%D1%83%CF%83%CF%85+%D1%82%D0%BD%CE%B9%CE%B7%D0%BA%3F;%F0%9D%93%AE%F0%9D%93%B5+%F0%9D%93%AC%F0%9D%93%AA%F0%9D%93%AC%F0%9D%93%AA)](https://git.io/typing-svg)
 
 <img width="336" height="336" alt="Skatebox nation XD" src="https://github.com/user-attachments/assets/41f452bb-c72b-483e-812b-4a3153f962d0" />
 
